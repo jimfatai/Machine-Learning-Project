@@ -9,6 +9,9 @@ Housing Regression MLE is an end-to-end machine learning pipeline for predicting
 The codebase is organized into distinct pipelines following the flow:
 `Load → Preprocess → Feature Engineering → Train → Tune → Evaluate → Inference → Batch → Serve`
 
+## Tutorial For This Project
+[![YouTube Tutorial](https://img.youtube.com/vi/Y0SbCp4fUvA/0.jpg)](https://www.youtube.com/watch?v=Y0SbCp4fUvA&t=4962s)
+
 ### Core Modules
 
 - **`src/feature_pipeline/`**: Data loading, preprocessing, and feature engineering
